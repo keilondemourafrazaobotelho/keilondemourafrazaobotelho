@@ -35,6 +35,20 @@ Aplicação com frontend e backend desenvolvida para ajudar a reduzir o desperd�
 
 ---
 
+<div align="center">
+
+## JOVEM APRENDIZ — MAHLE
+
+<img width="242" height="74" alt="image" src="https://github.com/user-attachments/assets/0b18a076-971b-45ba-a281-e8f2d6a23987" />
+
+**Jovem Aprendiz na MAHLE**
+
+Experiência que contribui para meu desenvolvimento profissional, aprendizado contínuo e crescimento na área de tecnologia.
+
+</div>
+
+---
+
 ## 🎯Objetivos profissionais
 
 - Aprimorar meus conhecimentos em programação.
@@ -46,7 +60,5 @@ Aplicação com frontend e backend desenvolvida para ajudar a reduzir o desperd�
 ---
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0066CC,50:0B1F3A,100:050816&height=100&section=footer"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B1A,50:102B5C,100:00C8FF&height=130&section=footer&text=Obrigado+por+visitar+meu+GitHub!&fontSize=22&fontColor=FFFFFF&fontAlignY=55&animation=twinkling&fontAlign=50&desc=Sua+visita+%C3%A9+muito+bem-vinda!&descSize=12&descAlignY=80" width="100%" alt="Obrigado por visitar meu GitHub" />
 </div>
