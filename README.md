@@ -1,6 +1,6 @@
  <div align="center">
 
-<img width="1672" height="941" alt="Banner tecnológico futurista de Keilon ҡар" src="https://github.com/user-attachments/assets/e292b418-6069-4fe3-88ad-18f2f85d084d" />
+<img width="1650" height="770" alt="Banner tecnológico futurista de Keilon ҡар" src="https://github.com/user-attachments/assets/e292b418-6069-4fe3-88ad-18f2f85d084d" />
 
 
 ![Apresentação](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Bem-vindo+ao+meu+GitHub!;Estudante+de+Tecnologia+da+Informação;Transformando+ideias+em+código)
@@ -35,7 +35,7 @@ Aplicação com frontend e backend desenvolvida para ajudar a reduzir o desperd�
 
 ---
 
-## Objetivos profissionais
+## 🎯Objetivos profissionais
 
 - Aprimorar meus conhecimentos em programação.
 - Desenvolver projetos cada vez melhores.
