@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 💻 [SUBSTITUA AQUI — SEU NOME]
+# 💻 [Keilon de Moura]
 
 **Estudante de Curso Técnico em Tecnologia da Informação**
 
@@ -21,8 +21,8 @@ Olá! Sou estudante de **Curso Técnico em Tecnologia da Informação** e estou 
 Atualmente, estou desenvolvendo meus conhecimentos em desenvolvimento de sistemas, lógica de programação e tecnologias web.
 
 - 🎓 Curso: Estudante de Técnico em TI.
-- 📍 Localização: [SUBSTITUA AQUI — SUA CIDADE/PAÍS]
-- 🚀 Objetivo: [SUBSTITUA AQUI — SEU OBJETIVO]
+- 📍 Localização: [JAGUARIÚNA/BRASIL]
+- 🚀 Objetivo: [EM ANÁLISE...]
 - 📚 Sempre buscando aprender coisas novas.
 
 ---
