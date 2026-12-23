@@ -31,6 +31,8 @@
 
 Aplicação com frontend e backend desenvolvida para ajudar a reduzir o desperdício de produtos. O sistema busca alertar sobre produtos próximos do vencimento, facilitando o acompanhamento e o controle de validade.
 
+#Acesse e veja: https://github.com/maahlopes/Projeto_SemPerda.git
+
 ---
 
 ## Objetivos profissionais
