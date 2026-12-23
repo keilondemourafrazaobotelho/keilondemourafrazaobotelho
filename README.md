@@ -8,7 +8,7 @@
 
 *Aprendendo, praticando e evoluindo um código de cada vez.*
 
-![Profile Views](https://komarev.com/ghpvc/?username=SEU_USUARIO&color=6C63FF&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=keilondemourafrazaobotelho&color=6C63FF&style=flat-square)
 
 </div>
 
